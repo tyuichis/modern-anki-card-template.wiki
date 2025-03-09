@@ -43,7 +43,7 @@ Based on your subject, there **is** actually a structure to how your colors are 
 
 For example, for **Computer Science**:
 
-#### **Purple**  
+**Purple**  
 - **Category**: Algorithms and Data Structures  
 - **Explanation**: Represents topics related to computational techniques, problem-solving methods, and fundamental data structures used in computer science.  
 - **Examples**:  
