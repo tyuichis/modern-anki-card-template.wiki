@@ -1,6 +1,6 @@
-The `main` section tag uses an `accent-{color}` class to define the card's accent colors.
+You can change the accent color by editing the `accent-{color}` class on the `main` tag on the Front and Back sides of each Card template.
 
-In **version 2**, you now have two options for setting the accent color:
+As of **version 2**, you now have **two options** for setting the accent color:
 
 ### 1. Static Accent Color
 Use a specific color name (e.g., `accent-blue`, `accent-red`) to apply a fixed color scheme.
