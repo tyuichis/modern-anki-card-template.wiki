@@ -21,14 +21,14 @@ Use a specific color name (e.g., `accent-blue`, `accent-red`) to apply a fixed c
 ```
 
 ### 2. "Smart" Accent Color (Recommended)
-Use `accent-smart` to have the card automatically color-coded based on the `Subject` field. The card will load a `_{subject}.json` file (from `collection.media/`) to load your color settings.
+Use `accent-smart` to have the card automatically color-coded based on the `Subject` field. The card will load a `_color-preset-{subject}.json` file (from `collection.media/`) to load your color settings.
 
 **Example:**
 ```html
 <section id="main" class="accent-smart">
 ```
 
-If you had a file like `_languages.json`, you can define colors for different subjects as follows:
+If you had a file like `_color-preset-languages.json`, you can define colors for different subjects as follows:
 
 ```json
 {
@@ -59,3 +59,6 @@ If you had a file like `_languages.json`, you can define colors for different su
 
 > [!TIP]
 > Use the AI prompt to generate color labels for your study deck, which can be found in the `docs/` directory. This makes the process of generating and applying color coding faster and easier.
+
+> [!IMPORTANT]
+> You don't necessarily need to follow the `_color-preset-{subject}.json` file name. You can use `_color-preset-custom.json` to add any `"subject" : "color"` key-value pair.
